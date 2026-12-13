@@ -1,0 +1,29 @@
+# Secrets
+gcp_credentials.json
+**/gcp_credentials.json
+*.pem
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+ve/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data & logs (raw data too large for GitHub)
+raw_data/
+logs/
+*.log
+
+# dbt
+apple_analytics/target/
+apple_analytics/dbt_packages/
+apple_analytics/logs/
+
+# OS
+.DS_Store

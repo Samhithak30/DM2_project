@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: project-dm-2
+    schema: apple_analysis_ds
+    tables:
+      - name: raw_reddit
+      - name: raw_stackexchange

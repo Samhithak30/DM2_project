@@ -1,0 +1,5 @@
+praw
+google-cloud-storage
+google-cloud-bigquery
+dbt-bigquery
+db-dtypes
